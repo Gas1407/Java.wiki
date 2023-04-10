@@ -1,0 +1,1 @@
+Se puede utilizar la Wiki para construir documentaciones propias sobre temas en particular, y que directamente se almacene dentro de GitHub
