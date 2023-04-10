@@ -1,7 +1,6 @@
 Welcome to the Java wiki!
 
 
-hola que tal, como estas ? todo bien y vos ?? 
+Aca podremos plasmar todo lo que sabemos sobre un tema en especifico
 
-
-chau 
+Saludos! 
